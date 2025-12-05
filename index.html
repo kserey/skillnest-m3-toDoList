@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mi Portafolio - To Do List</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="container">
+        <header>
+            <h1>Mis Tareas</h1>
+            <p id="fecha-actual"></p>
+        </header>
+
+        <div class="input-group">
+            <input type="text" id="nuevaTarea" placeholder="Escribe una nueva tarea...">
+            <button id="btnAgregar" onclick="agregarTarea()">Agregar</button>
+        </div>
+
+        <div class="list-container">
+            <ul id="listaTareas">
+            </ul>
+        </div>
+        
+        <p id="mensajeError" class="error-text"></p>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
